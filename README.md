@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>✏️ Been thinking about DevOps recently.</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
@@ -17,9 +17,7 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=gnotai&theme=github-dark&mode=dark" alt="gnotai's GitHub Trophies" />
 </p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=gnotai&theme=github-dark&mode=dark" alt="gnotai's Activity Graph" />
-</p>
+
 
 <p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> </p>
 
@@ -27,4 +25,3 @@
   <!---->
 </div>
 
-<p align="center"><sub>gnotai</sub></p>
